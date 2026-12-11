@@ -8,14 +8,9 @@ NovArc Health is building practical digital solutions for modern healthcare oper
 - Reliable delivery practices for secure and maintainable web systems
 - Clear operational standards across planning, release, and production deployment
 
-## Public Presence
+## Website
 
-- Website: [www.novarchealth.com](https://www.novarchealth.com)
-- Organization account: [NovArc-Health](https://github.com/NovArc-Health)
-
-## Core Repository
-
-- [public-website](https://github.com/NovArc-Health/public-website): organization website codebase and deployment workflows
+Visit the [NovArc Health website](https://www.novarchealth.com).
 
 ## Contact
 
